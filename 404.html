@@ -1,0 +1,73 @@
+---
+layout: none
+permalink: /404.html
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>404 - Page Not Found</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      font-family: "Roboto", sans-serif;
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('{{ "/404-bg.jpg" | relative_url }}') no-repeat center center fixed;
+      background-size: cover;
+    }
+    
+    a {
+  background: linear-gradient(90deg, #00b4d8, #00ff99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s ease-in-out;
+}
+
+a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    a {
+      color: #ffd166;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <p><i><a href = "https://open.spotify.com/track/5wW92RgvtGIsbmX6CUlLHy?si=187a8f0de84a45b3">is it only human to escape into delusion and if i should try to prove it would i win or would i lose it</a></p>
+  <p><a href="{{ site.baseurl }}/">Return Home</a></p>
+</body>
+</html>
+
