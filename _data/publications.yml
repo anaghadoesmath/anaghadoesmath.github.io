@@ -1,0 +1,32 @@
+# Add `arxiv_url` to any entry below to automatically show an arXiv link.
+# Optional fields supported by the template: `note`, `venue`, and `pdf_url`.
+
+sections:
+  - title: Working Papers
+    categories:
+      - title: Learning Theory
+        entries:
+          - title: Truthful Calibration Measures for Sequential Prediction.
+            authors:
+              - name: Anagha
+              - name: Jason Hartline
+                url: https://sites.northwestern.edu/hartline
+              - name: Lunjia Hu
+                url: https://lunjiahu.com/
+              - name: Jonathan Ullman
+                url: https://jonathan-ullman.github.io/
+              - name: Yifan Wu
+                url: https://yifanwu.me/
+            arxiv_url:
+
+      - title: Miscellaneous
+        entries:
+          - title: GPU-accelerated Search for Fast Matrix Multiplication.
+            authors:
+              - name: Zeke Medley
+              - name: Anagha
+              - name: Quan Luu
+              - name: Panagiotos Manolios
+                url: https://www.ccs.neu.edu/~pete/
+            note: contribution order
+            arxiv_url:

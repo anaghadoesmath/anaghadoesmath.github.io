@@ -3,53 +3,49 @@ layout: page
 title: Publications
 ---
 
-
 <style>
-  .working-papers strong,
-  .working-papers b {
+  .publication-list strong,
+  .publication-list b {
     color: inherit;
   }
 </style>
 
-<section class="working-papers">
-  <h2><b>Working Papers</b></h2>
+{% for section in site.data.publications.sections %}
+  <section class="publication-list">
+    <h2><b>{{ section.title }}</b></h2>
 
-  <h3>Learning Theory</h3>
-  <ol>
-    <li>
-      <strong>Truthful Calibration Measures for Sequential Prediction.</strong><br>
-      Anagha,
-      <a href="https://sites.northwestern.edu/hartline">Jason Hartline</a>,
-      <a href="https://lunjiahu.com/">Lunjia Hu</a>,
-      <a href="https://jonathan-ullman.github.io/">Jonathan Ullman</a>,
-      <a href="https://yifanwu.me/">Yifan Wu</a>.<br>
-    </li>
-  </ol>
+    {% for category in section.categories %}
+      {% if category.title %}
+        <h3>{{ category.title }}</h3>
+      {% endif %}
 
-  <h3>Miscellaneous</h3>
-  <ol>
-    <li>
-      <strong>GPU-accelerated Search for Fast Matrix Multiplication.</strong><br>
-      Zeke Medley, Anagha, Quan Luu,
-      <a href="https://www.ccs.neu.edu/~pete/">Panagiotos Manolios</a>.
-      (contribution order)<br>
-    </li>
-  </ol>
-</section>
-
-
-
-
-
-<!--
-<ol>
-  <li>
-    <strong>Paper Title.</strong><br>
-    Author One, Author Two, and Anagha Gokul.<br>
-    Venue or status, year.
-    [<a href="">pdf</a>]
-    [<a href="">arXiv</a>]
-  </li>
-</ol>
--->
-
+      <ol>
+        {% for publication in category.entries %}
+          <li>
+            <strong>{{ publication.title }}</strong><br>
+            {% for author in publication.authors %}
+              {% if author.url %}
+                <a href="{{ author.url }}">{{ author.name }}</a>
+              {% else %}
+                {{ author.name }}
+              {% endif %}{% unless forloop.last %}, {% endunless %}
+            {% endfor %}
+            {% if publication.note %} ({{ publication.note }}){% endif %}
+            {% if publication.venue %}
+              <br>{{ publication.venue }}
+            {% endif %}
+            {% if publication.arxiv_url or publication.pdf_url %}
+              <br>
+            {% endif %}
+            {% if publication.arxiv_url %}
+              [<a href="{{ publication.arxiv_url }}">arXiv</a>]
+            {% endif %}
+            {% if publication.pdf_url %}
+              [<a href="{{ publication.pdf_url }}">pdf</a>]
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    {% endfor %}
+  </section>
+{% endfor %}
