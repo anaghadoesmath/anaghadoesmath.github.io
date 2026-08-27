@@ -17,7 +17,7 @@ sections:
                 url: https://jonathan-ullman.github.io/
               - name: Yifan Wu
                 url: https://yifanwu.me/
-            arxiv_url:https://arxiv.org/abs/2608.21348v1
+            arxiv_url: https://arxiv.org/abs/2608.21348v1
 
       - title: Miscellaneous
         entries:
