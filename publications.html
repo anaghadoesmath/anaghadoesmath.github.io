@@ -4,9 +4,36 @@ title: Publications
 ---
 
 <style>
+  .publication-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.1rem;
+  }
+
   .publication-list strong,
   .publication-list b {
     color: inherit;
+  }
+
+  .publication-link-button {
+    display: inline-block;
+    padding: 0.12rem 0.65rem;
+    border: 1px solid #ac4142;
+    border-radius: 999px;
+    color: #ac4142;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+  }
+
+  .publication-link-button:hover,
+  .publication-link-button:focus {
+    background: #ac4142;
+    color: #fff;
+    text-decoration: none;
   }
 </style>
 
@@ -22,7 +49,15 @@ title: Publications
       <ol>
         {% for publication in category.entries %}
           <li>
-            <strong>{{ publication.title }}</strong><br>
+            <div class="publication-title-row">
+              <strong>{{ publication.title }}</strong>
+              {% if publication.arxiv_url %}
+                <a class="publication-link-button" href="{{ publication.arxiv_url }}">arXiv</a>
+              {% endif %}
+              {% if publication.pdf_url %}
+                <a class="publication-link-button" href="{{ publication.pdf_url }}">pdf</a>
+              {% endif %}
+            </div>
             {% for author in publication.authors %}
               {% if author.url %}
                 <a href="{{ author.url }}">{{ author.name }}</a>
@@ -33,15 +68,6 @@ title: Publications
             {% if publication.note %} ({{ publication.note }}){% endif %}
             {% if publication.venue %}
               <br>{{ publication.venue }}
-            {% endif %}
-            {% if publication.arxiv_url or publication.pdf_url %}
-              <br>
-            {% endif %}
-            {% if publication.arxiv_url %}
-              [<a href="{{ publication.arxiv_url }}">arXiv</a>]
-            {% endif %}
-            {% if publication.pdf_url %}
-              [<a href="{{ publication.pdf_url }}">pdf</a>]
             {% endif %}
           </li>
         {% endfor %}

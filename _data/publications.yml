@@ -1,4 +1,4 @@
-# Add `arxiv_url` to any entry below to automatically show an arXiv link.
+# Add `arxiv_url` to any entry below to automatically show an arXiv button.
 # Optional fields supported by the template: `note`, `venue`, and `pdf_url`.
 
 sections:
@@ -29,4 +29,4 @@ sections:
               - name: Panagiotos Manolios
                 url: https://www.ccs.neu.edu/~pete/
             note: contribution order
-            arxiv_url:
+            # arxiv_url: https://arxiv.org/abs/XXXX.XXXXX
