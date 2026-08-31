@@ -30,4 +30,6 @@ sections:
               - name: Panagiotis Manolios
                 url: https://www.ccs.neu.edu/~pete/
             note: contribution order
+            pdf_url: https://percisely.xyz/flip-graph-figures/paper.pdf
+            tldr: We find a way to multiply 7 &times; 7 matrices over F<sub>2</sub> using 245 multiplications, a three-multiplication improvement over the previous record.
             # arxiv_url: https://arxiv.org/abs/XXXX.XXXXX
