@@ -50,6 +50,54 @@ title: Publications
   .publication-link-button:active {
     background: rgba(172, 65, 66, 0.14);
   }
+
+  .publication-tldr {
+    margin-top: 0.55rem;
+    max-width: 42rem;
+  }
+
+  .publication-tldr summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: #ac4142;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    list-style: none;
+  }
+
+  .publication-tldr summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .publication-tldr summary::before {
+    content: "+";
+    font-size: 1rem;
+    line-height: 1;
+  }
+
+  .publication-tldr[open] summary::before {
+    content: "\2212";
+  }
+
+  .publication-tldr summary:hover {
+    text-decoration: underline;
+  }
+
+  .publication-tldr summary:focus-visible {
+    border-radius: 0.2rem;
+    outline: 3px solid rgba(172, 65, 66, 0.2);
+    outline-offset: 2px;
+  }
+
+  .publication-tldr p {
+    margin: 0.45rem 0 0;
+    padding: 0.65rem 0.8rem;
+    border-left: 2px solid #ac4142;
+    background: rgba(172, 65, 66, 0.06);
+    line-height: 1.55;
+  }
 </style>
 
 {% for section in site.data.publications.sections %}
@@ -83,6 +131,12 @@ title: Publications
             {% if publication.note %} ({{ publication.note }}){% endif %}
             {% if publication.venue %}
               <br>{{ publication.venue }}
+            {% endif %}
+            {% if publication.tldr %}
+              <details class="publication-tldr">
+                <summary>TL;DR</summary>
+                <p>{{ publication.tldr }}</p>
+              </details>
             {% endif %}
           </li>
         {% endfor %}
