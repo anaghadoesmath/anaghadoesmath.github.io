@@ -18,6 +18,7 @@ sections:
               - name: Yifan Wu
                 url: https://yifanwu.me/
             arxiv_url: https://arxiv.org/abs/2608.21348v1
+            venue: In submission.
             tldr: Exact truthfulness is incompatible with soundness and completeness for sequential binary prediction, but approximately truthful calibration measures can get exponentially close to truthful while retaining both properties.
 
       - title: Miscellaneous
@@ -31,5 +32,6 @@ sections:
                 url: https://www.ccs.neu.edu/~pete/
             note: contribution order
             pdf_url: https://percisely.xyz/flip-graph-figures/paper.pdf
+            venue: Accepted to ALENEX 2027.
             tldr: We find a way to multiply 7 &times; 7 matrices over F<sub>2</sub> using 245 multiplications, a three-multiplication improvement over the previous record.
             # arxiv_url: https://arxiv.org/abs/XXXX.XXXXX
