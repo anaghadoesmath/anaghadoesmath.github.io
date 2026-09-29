@@ -18,7 +18,7 @@ sections:
               - name: Yifan Wu
                 url: https://yifanwu.me/
             arxiv_url: https://arxiv.org/abs/2608.21348v1
-            venue: In submission.
+            venue: Accepted to SODA 2027.
             tldr: Exact truthfulness is incompatible with soundness and completeness for sequential binary prediction, but approximately truthful calibration measures can get exponentially close to truthful while retaining both properties.
 
       - title: Miscellaneous

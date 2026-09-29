@@ -1,0 +1,12 @@
+items:
+  - date: Sept. 2026
+    date_iso: 2026-09
+    text: GPU-accelerated Search for Fast Matrix Multiplication was accepted to ALENEX 2027.
+    url: https://percisely.xyz/flip-graph-figures/paper.pdf
+    link_label: Paper
+
+  - date: Sept. 2026
+    date_iso: 2026-09
+    text: Truthful Calibration Measures for Sequential Prediction was accepted to SODA 2027.
+    url: https://arxiv.org/abs/2608.21348v1
+    link_label: arXiv

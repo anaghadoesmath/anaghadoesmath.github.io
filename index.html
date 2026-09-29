@@ -3,6 +3,68 @@ layout: default
 title: About me
 ---
 
+<style>
+  .news-section {
+    margin-top: 2.25rem;
+    max-width: 48rem;
+  }
+
+  .news-section h2 {
+    margin-bottom: 0.45rem;
+  }
+
+  .news-list {
+    margin: 0 !important;
+    padding: 0;
+    border-top: 1px solid #ddd;
+    list-style: none;
+  }
+
+  .news-list li {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 1rem;
+    margin: 0;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .news-date {
+    color: #777;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .news-list p {
+    margin: 0;
+  }
+
+  .news-link {
+    margin-left: 0.3rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  body.dark-mode .news-list,
+  body.dark-mode .news-list li {
+    border-color: #444;
+  }
+
+  body.dark-mode .news-date {
+    color: #aaa;
+  }
+
+  @media (max-width: 32em) {
+    .news-list li {
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+    }
+  }
+</style>
+
 <p>
 Hello there! I am Anagha, and I am a second year PhD student in the Computer Science department at Khoury College, Northeastern University. I am extremely fortunate to be advised by <a href="https://jonathan-ullman.github.io/">Jonathan Ullman </a>  and <a href = "https://lunjiahu.com/">Lunjia Hu.</a> I am a part of the <a href="https://theory.khoury.northeastern.edu/index.html">Theory Group</a>.
 </p>
@@ -14,6 +76,23 @@ I am broadly interested in problems in theoretical computer science. More recent
 <p>
 I am organizing the <a href="https://theory.khoury.northeastern.edu/seminar.html">Khoury Theory Seminar</a> in Fall 2026. Reach out to me if you are in the area and are interested in giving a talk!
 </p>
+
+<section class="news-section" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul class="news-list">
+    {% for item in site.data.news.items %}
+      <li>
+        <time class="news-date" datetime="{{ item.date_iso }}">{{ item.date }}</time>
+        <p>
+          {{ item.text }}
+          {% if item.url %}
+            <a class="news-link" href="{{ item.url }}">{{ item.link_label }} &rarr;</a>
+          {% endif %}
+        </p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
 
 <p>
 You should find everything else in the sidebar. Feel free to contact me at <a href="mailto:anagha.g.math@gmail.com">anagha.g.math@gmail.com.</a>
