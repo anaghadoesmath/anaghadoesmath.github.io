@@ -1,5 +1,9 @@
 items:
 
+  - date: Jan. 2027
+    date_iso: 2027-01
+    text: I will be in the Bay Area from Jan 11 to 18th. Say hi to me at ITCS!
+
   - date: Sept. 2026
     date_iso: 2026-09
     text: Truthful Calibration Measures for Sequential Prediction was accepted to SODA 2027.
