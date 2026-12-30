@@ -2,8 +2,7 @@
 # Optional fields supported by the template: `note`, `venue`, `pdf_url`, and `tldr`.
 
 sections:
-  - title: Working Papers
-    categories:
+  - categories:
       - title: Learning Theory
         entries:
           - title: Truthful Calibration Measures for Sequential Prediction.
